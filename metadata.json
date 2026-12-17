@@ -1,0 +1,6 @@
+{
+  "name": "مداوم — مراقبة وزيارة تلقائية",
+  "description": "موقع يعمل تلقائياً للدخول إلى الرابط المستهدف والبقاء فيه لمدة دقيقة واحدة كل عشر دقائق بشكل مستمر بدون توقف.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
